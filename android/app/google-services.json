@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1032916888635",
+    "project_id": "taskmate-23adb",
+    "storage_bucket": "taskmate-23adb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032916888635:android:a78a70e1dbd2c607d6c01e",
+        "android_client_info": {
+          "package_name": "com.example.jadwal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAojLSYnBwSPVayP886v7smrXqWxwHetv0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
